@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ApplicationCountdown from "./application-countdown";
 
 const Arrow = ({ diagonal = false }: { diagonal?: boolean }) => (
   <svg aria-hidden="true" viewBox="0 0 20 20" className={diagonal ? "arrow-icon arrow-diagonal" : "arrow-icon"}>
@@ -35,6 +36,7 @@ const testimonials = [
 export default function Home() {
   return (
     <main>
+      <ApplicationCountdown />
       <header className="site-header shell">
         <a className="brand" href="#top" aria-label="Agent Academy home">
           <span className="brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>
@@ -50,7 +52,7 @@ export default function Home() {
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="live-dot" /> COHORT 05 · APPLICATIONS CLOSE DEC 27</div>
+          <div className="eyebrow"><span className="live-dot" /> COHORT 05 · APPLICATIONS NOW OPEN</div>
           <h1>Master<br />Production <span className="serif-word">Agents</span></h1>
           <p className="hero-dek">A hands-on course for people ready to build AI agents that do real work—not just give a good demo.</p>
           <div className="hero-actions">
